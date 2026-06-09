@@ -1,0 +1,1 @@
+# chitradurga_topographic_ruggedness_index_1
